@@ -1,0 +1,11 @@
+config-version: 1
+
+placeholderapi:
+  hook: true
+  fail-silently: true
+
+simple-voice-chat:
+  hook: true
+  mirror-mutes: true
+  hidden-nametag-speaking-indicator: true
+  fail-silently: true
